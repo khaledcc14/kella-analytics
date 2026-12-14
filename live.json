@@ -1,50 +1,6 @@
 {
-    "data": [
-        {
-            "id": 19722061,
-            "sport_id": 1,
-            "league_id": 8,
-            "season_id": 28083,
-            "stage_id": 77482558,
-            "group_id": null,
-            "aggregate_id": null,
-            "round_id": 407860,
-            "state_id": 2,
-            "venue_id": 270,
-            "name": "Coventry City vs Aston Villa",
-            "starting_at": "2026-12-13 16:30:00",
-            "result_info": null,
-            "leg": "1/1",
-            "details": null,
-            "length": 90,
-            "placeholder": false,
-            "has_odds": true,
-            "has_premium_odds": true,
-            "starting_at_timestamp": 1797179400
-        },
-        {
-            "id": 19735087,
-            "sport_id": 1,
-            "league_id": 82,
-            "season_id": 28321,
-            "stage_id": 77482714,
-            "group_id": null,
-            "aggregate_id": null,
-            "round_id": 409198,
-            "state_id": 3,
-            "venue_id": 1618,
-            "name": "TSG Hoffenheim vs FC Bayern München",
-            "starting_at": "2026-12-13 16:30:00",
-            "result_info": null,
-            "leg": "1/1",
-            "details": null,
-            "length": 90,
-            "placeholder": false,
-            "has_odds": true,
-            "has_premium_odds": true,
-            "starting_at_timestamp": 1797179400
-        }
-    ],
+    "data": [],
+    "message": "No result(s) found matching your request. Either the query did not return any results or you don't have access to it via your current subscription.",
     "subscription": [
         {
             "meta": [],
